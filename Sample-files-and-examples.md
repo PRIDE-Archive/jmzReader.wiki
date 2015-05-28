@@ -1,4 +1,4 @@
-Test Files
+#Test Files
 
 The jmzReader contains a collection of example files of the various file formats. 
 
@@ -11,6 +11,7 @@ This example is based on the 55merge_omssa.mzid file and its peak list file 55me
 
 More detailed code examples can be found in the jmzReader interface page.
 
+```java
 /**
  * This example ignores any exception and error handling.
  * Furthermore, this example assumes that the corresponding
@@ -48,3 +49,4 @@ for (SpectrumIdentificationList sIdentList : sil) {
         Spectrum spectrum = jmzreader.getSpectrumByIndex(index);
     } // end spectrum identification results
 }
+```
